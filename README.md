@@ -1,6 +1,9 @@
 # 📍 FindMySearch
 A SwiftUI prototype inspired by Apple’s Find My app.
 
+## 🎥 Demo
+[▶️ Watch Demo Video](https://github.com/user-attachments/assets/bf4e501d-b9dd-491d-8c69-1833ea55aac2)
+
 ## ✨ Features
 - Search people by name
 - Live filtering
